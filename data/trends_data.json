@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:42:55.841731Z",
+  "last_updated": "2026-12-03T00:00:16.161506Z",
   "timeframe": "today 3-m",
   "regions": [
     {
@@ -415,200 +415,32 @@
   ],
   "cities": [
     {
-      "name": "Great Bardfield",
+      "name": "Blaydon",
       "nation": "England",
       "score_90d": 0,
-      "lat": 51.945682,
-      "lng": 0.443229
+      "lat": 54.965963,
+      "lng": -1.712881
     },
     {
-      "name": "Mobberley",
+      "name": "Great Linford",
       "nation": "England",
       "score_90d": 0,
-      "lat": 53.324118,
-      "lng": -2.310649
+      "lat": 52.0717778,
+      "lng": -0.7600445
     },
     {
-      "name": "Norton",
+      "name": "Wisbech",
       "nation": "England",
       "score_90d": 0,
-      "lat": 54.127981,
-      "lng": -0.785037
+      "lat": 52.665173,
+      "lng": 0.160682
     },
     {
-      "name": "Littleport",
+      "name": "Bayston Hill",
       "nation": "England",
       "score_90d": 0,
-      "lat": 52.4720244,
-      "lng": 0.3264148
-    },
-    {
-      "name": "Willingham",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.321128,
-      "lng": 0.081145
-    },
-    {
-      "name": "Wallingford",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.5982886,
-      "lng": -1.1251402
-    },
-    {
-      "name": "Scholes",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.456001,
-      "lng": -1.414626
-    },
-    {
-      "name": "Brierley Hill",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.4796381,
-      "lng": -2.1247527
-    },
-    {
-      "name": "Whaley Bridge",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.3301509,
-      "lng": -1.9843242
-    },
-    {
-      "name": "Whitchurch",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.969273,
-      "lng": -2.683953
-    },
-    {
-      "name": "Tadcaster",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.8852975,
-      "lng": -1.2595975
-    },
-    {
-      "name": "Belton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.7829529,
-      "lng": -1.3387918
-    },
-    {
-      "name": "Hythe",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.069187,
-      "lng": 1.084038
-    },
-    {
-      "name": "Bideford",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.018145,
-      "lng": -4.206422
-    },
-    {
-      "name": "Ackworth",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.651807,
-      "lng": -1.325333
-    },
-    {
-      "name": "Colyton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.7405628,
-      "lng": -3.0701242
-    },
-    {
-      "name": "Ipsden",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.565265,
-      "lng": -1.069125
-    },
-    {
-      "name": "London Colney",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.723876,
-      "lng": -0.295664
-    },
-    {
-      "name": "Wickham",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.4435061,
-      "lng": -1.4333217
-    },
-    {
-      "name": "Holbeach",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.80421,
-      "lng": 0.018004
-    },
-    {
-      "name": "Brading",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.681208,
-      "lng": -1.142232
-    },
-    {
-      "name": "Quinton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.1823153,
-      "lng": -0.8646611
-    },
-    {
-      "name": "Bedworth",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.479283,
-      "lng": -1.46632
-    },
-    {
-      "name": "Wadebridge",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.5164359,
-      "lng": -4.837314
-    },
-    {
-      "name": "Wendover",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.767688,
-      "lng": -0.744321
-    },
-    {
-      "name": "Chester",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.190887,
-      "lng": -2.890896
-    },
-    {
-      "name": "Mellor",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.772188,
-      "lng": -2.525028
-    },
-    {
-      "name": "Earlswood",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.366599,
-      "lng": -1.861403
+      "lat": 52.673715,
+      "lng": -2.767052
     },
     {
       "name": "Corfe Castle",
@@ -618,102 +450,18 @@
       "lng": -2.057226
     },
     {
-      "name": "Waddington",
+      "name": "Broughton",
       "nation": "England",
       "score_90d": 0,
-      "lat": 53.899592,
-      "lng": -2.4221637
+      "lat": 53.5655669,
+      "lng": -0.5536713
     },
     {
-      "name": "West Horsley",
+      "name": "Ketley",
       "nation": "England",
       "score_90d": 0,
-      "lat": 51.262442,
-      "lng": -0.450487
-    },
-    {
-      "name": "Baslow",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.246958,
-      "lng": -1.620164
-    },
-    {
-      "name": "Maltby",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 54.513785,
-      "lng": -1.279213
-    },
-    {
-      "name": "Wolverton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.060942,
-      "lng": -0.811855
-    },
-    {
-      "name": "Atherton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.524968,
-      "lng": -2.49058
-    },
-    {
-      "name": "Halfway",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.413031,
-      "lng": -1.415081
-    },
-    {
-      "name": "Failsworth",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.50781,
-      "lng": -2.161864
-    },
-    {
-      "name": "Cheadle",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.3936441,
-      "lng": -2.2122068
-    },
-    {
-      "name": "Pocklington",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.931568,
-      "lng": -0.776104
-    },
-    {
-      "name": "Innsworth",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.887147,
-      "lng": -2.203445
-    },
-    {
-      "name": "Hawkinge",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.1154427,
-      "lng": 1.1637543
-    },
-    {
-      "name": "Milton Keynes",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.04,
-      "lng": -0.759
-    },
-    {
-      "name": "Seasalter",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.34822,
-      "lng": 1.005063
+      "lat": 52.695475,
+      "lng": -2.48102
     },
     {
       "name": "Liversedge",
@@ -723,249 +471,11 @@
       "lng": -1.69426
     },
     {
-      "name": "Bestwood Village",
+      "name": "Mere",
       "nation": "England",
       "score_90d": 0,
-      "lat": 53.0245547,
-      "lng": -1.1754342
-    },
-    {
-      "name": "Melksham",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.3759342,
-      "lng": -2.1314633
-    },
-    {
-      "name": "Saint Austell",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.42604,
-      "lng": -2.745625
-    },
-    {
-      "name": "King's Lynn",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.753867,
-      "lng": 0.395477
-    },
-    {
-      "name": "Longridge",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.819781,
-      "lng": -2.600844
-    },
-    {
-      "name": "Ashford",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.148555,
-      "lng": 0.872257
-    },
-    {
-      "name": "Lechlade-on-Thames",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.6944942,
-      "lng": -1.6922057
-    },
-    {
-      "name": "Nazeing",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.7399272,
-      "lng": 0.0470351
-    },
-    {
-      "name": "Balderton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.057323,
-      "lng": -0.77627
-    },
-    {
-      "name": "Prees",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.897032,
-      "lng": -2.666002
-    },
-    {
-      "name": "Clapham",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.461447,
-      "lng": -0.138627
-    },
-    {
-      "name": "Stithians",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.180767,
-      "lng": -5.177374
-    },
-    {
-      "name": "Wolvey",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.48702,
-      "lng": -1.367896
-    },
-    {
-      "name": "Saint Neots",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.22758,
-      "lng": -0.270379
-    },
-    {
-      "name": "Ibstock",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.6883907,
-      "lng": -1.3987871
-    },
-    {
-      "name": "Sedbergh",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 54.346007,
-      "lng": -2.483718
-    },
-    {
-      "name": "Medstead",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.129972,
-      "lng": -1.0644445
-    },
-    {
-      "name": "Friskney",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.050851,
-      "lng": 0.228897
-    },
-    {
-      "name": "Bickerstaffe",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.5238888,
-      "lng": -2.8420946
-    },
-    {
-      "name": "Beeford",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.967636,
-      "lng": -0.283701
-    },
-    {
-      "name": "Burton Latimer",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.364069,
-      "lng": -0.664166
-    },
-    {
-      "name": "Thatcham",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.4024177,
-      "lng": -1.257412
-    },
-    {
-      "name": "Gilberdyke",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.748023,
-      "lng": -0.73161
-    },
-    {
-      "name": "Handforth",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.350176,
-      "lng": -2.215825
-    },
-    {
-      "name": "Ripponden",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.673013,
-      "lng": -1.942588
-    },
-    {
-      "name": "Wath upon Dearne",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.502524,
-      "lng": -1.345065
-    },
-    {
-      "name": "Exmouth",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.619096,
-      "lng": -3.41468
-    },
-    {
-      "name": "Bootle",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.450693,
-      "lng": -2.994883
-    },
-    {
-      "name": "Paignton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.4377018,
-      "lng": -3.5632704
-    },
-    {
-      "name": "Shrewsbury",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.708,
-      "lng": -2.754
-    },
-    {
-      "name": "Calne",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.4388615,
-      "lng": -2.0013196
-    },
-    {
-      "name": "Titchfield",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.8490257,
-      "lng": -1.2354298
-    },
-    {
-      "name": "Dunstable",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.886132,
-      "lng": -0.520934
-    },
-    {
-      "name": "Isleham",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 52.355008,
-      "lng": 0.395806
-    },
-    {
-      "name": "Launton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 51.89769,
-      "lng": -1.115968
+      "lat": 51.0894379,
+      "lng": -2.2684427
     },
     {
       "name": "Hornchurch",
@@ -975,634 +485,669 @@
       "lng": 0.2181092
     },
     {
-      "name": "Doveridge",
+      "name": "Alton",
       "nation": "England",
       "score_90d": 0,
-      "lat": 52.904462,
-      "lng": -1.828309
+      "lat": 51.148904,
+      "lng": -0.975768
     },
     {
-      "name": "Lundin Links",
-      "nation": "Scotland",
+      "name": "Flitwick",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.2126211,
-      "lng": -2.9544147
+      "lat": 52.004324,
+      "lng": -0.493734
     },
     {
-      "name": "Ballater",
-      "nation": "Scotland",
+      "name": "Earlswood",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.049506,
-      "lng": -3.040517
+      "lat": 52.366599,
+      "lng": -1.861403
     },
     {
-      "name": "Maud",
-      "nation": "Scotland",
+      "name": "Innsworth",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.521428,
-      "lng": -2.129569
+      "lat": 51.887147,
+      "lng": -2.203445
     },
     {
-      "name": "Fort Augustus",
-      "nation": "Scotland",
+      "name": "Quinton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.144332,
-      "lng": -4.681487
+      "lat": 52.1823153,
+      "lng": -0.8646611
     },
     {
-      "name": "Wallyford",
-      "nation": "Scotland",
+      "name": "Ashbourne",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.940459,
-      "lng": -3.014788
+      "lat": 53.017333,
+      "lng": -1.734273
     },
     {
-      "name": "Dundonald",
-      "nation": "Northern Ireland",
+      "name": "Gilberdyke",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 54.5947412,
-      "lng": -5.8105342
+      "lat": 53.748023,
+      "lng": -0.73161
     },
     {
-      "name": "Newton Stewart",
-      "nation": "Scotland",
+      "name": "Ripponden",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 54.959045,
-      "lng": -4.4836737
+      "lat": 53.673013,
+      "lng": -1.942588
     },
     {
-      "name": "Stranraer",
-      "nation": "Scotland",
+      "name": "Madeley",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 54.9044332,
-      "lng": -5.026204
+      "lat": 52.636249,
+      "lng": -2.450207
     },
     {
-      "name": "Culloden",
-      "nation": "Scotland",
+      "name": "Pilning",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.4891455,
-      "lng": -4.1348941
+      "lat": 51.556377,
+      "lng": -2.6267285
     },
     {
-      "name": "Lennoxtown",
-      "nation": "Scotland",
+      "name": "Chilton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.973149,
-      "lng": -4.199243
+      "lat": 51.800289,
+      "lng": -1.005784
     },
     {
-      "name": "Blackridge",
-      "nation": "Scotland",
+      "name": "Barnstaple",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.8843825,
-      "lng": -3.7502801
+      "lat": 51.080406,
+      "lng": -4.060047
     },
     {
-      "name": "Kirriemuir",
-      "nation": "Scotland",
+      "name": "Clapham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.6731057,
-      "lng": -3.0043927
+      "lat": 51.461447,
+      "lng": -0.138627
     },
     {
-      "name": "Tranent",
-      "nation": "Scotland",
+      "name": "Wickham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.944497,
-      "lng": -2.953494
+      "lat": 51.4435061,
+      "lng": -1.4333217
     },
     {
-      "name": "Rutherglen",
-      "nation": "Scotland",
+      "name": "Burton Latimer",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.828432,
-      "lng": -4.21344
+      "lat": 52.364069,
+      "lng": -0.664166
     },
     {
-      "name": "Kintore",
-      "nation": "Scotland",
+      "name": "Bowness-on-Windermere",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.2369921,
-      "lng": -2.3455269
+      "lat": 54.3647264,
+      "lng": -2.9195522
     },
     {
-      "name": "Conon Bridge",
-      "nation": "Scotland",
+      "name": "Ipsden",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.565245,
-      "lng": -4.434724
+      "lat": 51.565265,
+      "lng": -1.069125
     },
     {
-      "name": "Drongan",
-      "nation": "Scotland",
+      "name": "Bolsover",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.4349632,
-      "lng": -4.4581786
+      "lat": 53.196946,
+      "lng": -1.256213
     },
     {
-      "name": "Banknock",
-      "nation": "Scotland",
+      "name": "Cleobury Mortimer",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.989822,
-      "lng": -3.955378
+      "lat": 52.378,
+      "lng": -2.477
     },
     {
-      "name": "Lanark",
-      "nation": "Scotland",
+      "name": "Midsomer Norton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.673627,
-      "lng": -3.778036
+      "lat": 51.2865803,
+      "lng": -2.4808115
     },
     {
-      "name": "Inverkeithing",
-      "nation": "Scotland",
+      "name": "Camborne",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.0308767,
-      "lng": -3.3977498
+      "lat": 50.2138802,
+      "lng": -5.299378
     },
     {
-      "name": "Keith",
-      "nation": "Scotland",
+      "name": "Melksham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.5427292,
-      "lng": -2.9523291
+      "lat": 51.3759342,
+      "lng": -2.1314633
     },
     {
-      "name": "Newport-on-Tay",
-      "nation": "Scotland",
+      "name": "Mabe Burnthouse",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.4397014,
-      "lng": -2.9416726
+      "lat": 50.1642721,
+      "lng": -5.1318738
     },
     {
-      "name": "Whitburn",
-      "nation": "Scotland",
+      "name": "Brentwood",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.866782,
-      "lng": -3.684901
+      "lat": 51.620165,
+      "lng": 0.301866
     },
     {
-      "name": "Patna",
-      "nation": "Scotland",
+      "name": "Padiham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.3637553,
-      "lng": -4.504322
+      "lat": 53.8011227,
+      "lng": -2.3200869
     },
     {
-      "name": "Westhill",
-      "nation": "Scotland",
+      "name": "Seasalter",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.4733664,
-      "lng": -4.1411194
+      "lat": 51.34822,
+      "lng": 1.005063
     },
     {
-      "name": "Neilston",
-      "nation": "Scotland",
+      "name": "Briston",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.782815,
-      "lng": -4.427202
+      "lat": 51.453802,
+      "lng": -2.597298
     },
     {
-      "name": "Kilsyth",
-      "nation": "Scotland",
+      "name": "Cringleford",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.9765389,
-      "lng": -4.0559704
+      "lat": 52.604289,
+      "lng": 1.239639
     },
     {
-      "name": "Nairn",
-      "nation": "Scotland",
+      "name": "Alcester",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.5850133,
-      "lng": -3.8681503
+      "lat": 52.21502,
+      "lng": -1.869576
     },
     {
-      "name": "Giffnock",
-      "nation": "Scotland",
+      "name": "Prees",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.8039361,
-      "lng": -4.2929605
+      "lat": 52.897032,
+      "lng": -2.666002
     },
     {
-      "name": "Forth",
-      "nation": "Scotland",
+      "name": "Long Bennington",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.765585,
-      "lng": -3.6882358
+      "lat": 52.989747,
+      "lng": -0.7665004
     },
     {
-      "name": "Garelochhead",
-      "nation": "Scotland",
+      "name": "Ellesmere Port",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.0802337,
-      "lng": -4.8253592
+      "lat": 53.278935,
+      "lng": -2.902251
     },
     {
-      "name": "Ingliston",
-      "nation": "Scotland",
+      "name": "Houghton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.9409887,
-      "lng": -3.3600787
+      "lat": 52.330324,
+      "lng": -0.1150244
     },
     {
-      "name": "Elgin",
-      "nation": "Scotland",
+      "name": "Bridport",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.6487891,
-      "lng": -3.3148459
+      "lat": 50.733785,
+      "lng": -2.7589005
     },
     {
-      "name": "Rosyth",
-      "nation": "Scotland",
+      "name": "Beeford",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.038871,
-      "lng": -3.420654
+      "lat": 53.967636,
+      "lng": -0.283701
     },
     {
-      "name": "East Linton",
-      "nation": "Scotland",
+      "name": "Barnet",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.9871488,
-      "lng": -2.6628247
+      "lat": 51.65309,
+      "lng": -0.2002261
     },
     {
-      "name": "Kinloss",
-      "nation": "Scotland",
+      "name": "Rowde",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.634864,
-      "lng": -3.5702598
+      "lat": 51.364057,
+      "lng": -2.032235
     },
     {
-      "name": "Anstruther",
-      "nation": "Scotland",
+      "name": "Braunstone Town",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.2227638,
-      "lng": -2.7005643
+      "lat": 52.615963,
+      "lng": -1.1826524
     },
     {
-      "name": "Kinghorn",
-      "nation": "Scotland",
+      "name": "Scholes",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.070737,
-      "lng": -3.174228
+      "lat": 53.456001,
+      "lng": -1.414626
     },
     {
-      "name": "Pencaitland",
-      "nation": "Scotland",
+      "name": "Curdridge",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.911207,
-      "lng": -2.891473
+      "lat": 50.917413,
+      "lng": -1.251572
     },
     {
-      "name": "Clydebank",
-      "nation": "Scotland",
+      "name": "Crookham Village",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.9026837,
-      "lng": -4.4034151
+      "lat": 51.2611407,
+      "lng": -0.8622987
     },
     {
-      "name": "Hillside",
-      "nation": "Scotland",
+      "name": "Disley",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.740491,
-      "lng": -2.476761
+      "lat": 53.353239,
+      "lng": -2.028995
     },
     {
-      "name": "Douglas",
-      "nation": "Scotland",
+      "name": "Lydney",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.556821,
-      "lng": -3.848002
+      "lat": 51.725929,
+      "lng": -2.531349
     },
     {
-      "name": "Fraserburgh",
-      "nation": "Scotland",
+      "name": "Hamble-le-Rice",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.6935974,
-      "lng": -2.0051497
+      "lat": 50.862386,
+      "lng": -1.325898
     },
     {
-      "name": "Sandbank",
-      "nation": "Scotland",
+      "name": "Bartestree",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.9809199,
-      "lng": -4.9478478
+      "lat": 52.067111,
+      "lng": -2.628887
     },
     {
-      "name": "Monifieth",
-      "nation": "Scotland",
+      "name": "Bedworth",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.481796,
-      "lng": -2.8180074
+      "lat": 52.479283,
+      "lng": -1.46632
     },
     {
-      "name": "Uddingston",
-      "nation": "Scotland",
+      "name": "Bestwood Village",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.8189907,
-      "lng": -4.0821743
+      "lat": 53.0245547,
+      "lng": -1.1754342
     },
     {
-      "name": "Grangemouth",
-      "nation": "Scotland",
+      "name": "Holbeach",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.0189027,
-      "lng": -3.7230303
+      "lat": 52.80421,
+      "lng": 0.018004
     },
     {
-      "name": "Kirkintilloch",
-      "nation": "Scotland",
+      "name": "Church Crookham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.938391,
-      "lng": -4.154905
+      "lat": 51.262866,
+      "lng": -0.838534
     },
     {
-      "name": "Oldmeldrum",
-      "nation": "Scotland",
+      "name": "Belton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.3350184,
-      "lng": -2.319738
+      "lat": 52.7829529,
+      "lng": -1.3387918
     },
     {
-      "name": "Hatton",
-      "nation": "Scotland",
+      "name": "Hatfield",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.4251056,
-      "lng": -1.9160096
+      "lat": 51.763467,
+      "lng": -0.225874
     },
     {
-      "name": "Largs",
-      "nation": "Scotland",
+      "name": "Ibstock",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.7948829,
-      "lng": -4.8695014
+      "lat": 52.6883907,
+      "lng": -1.3987871
     },
     {
-      "name": "Saltcoats",
-      "nation": "Scotland",
+      "name": "Paignton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.6332429,
-      "lng": -4.7887547
+      "lat": 50.4377018,
+      "lng": -3.5632704
     },
     {
-      "name": "Ballingry",
-      "nation": "Scotland",
+      "name": "Rushden",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.1647569,
-      "lng": -3.325291
+      "lat": 52.291157,
+      "lng": -0.598818
     },
     {
-      "name": "Thornhill",
-      "nation": "Scotland",
+      "name": "Andover",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.2406579,
-      "lng": -3.7649206
+      "lat": 51.207828,
+      "lng": -1.479355
     },
     {
-      "name": "Symington",
-      "nation": "Scotland",
+      "name": "Saint Leonards",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.600147,
-      "lng": -3.595407
+      "lat": 53.8944971,
+      "lng": -2.3296934
     },
     {
-      "name": "Johnstone",
-      "nation": "Scotland",
+      "name": "Aldington",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.836517,
-      "lng": -4.512283
+      "lat": 52.095649,
+      "lng": -1.908351
     },
     {
-      "name": "Strathpeffer",
-      "nation": "Scotland",
+      "name": "East Woodhay",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.588014,
-      "lng": -4.538192
+      "lat": 51.350506,
+      "lng": -1.416916
     },
     {
-      "name": "Abernethy",
-      "nation": "Scotland",
+      "name": "Chalfont Saint Peter",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.3327064,
-      "lng": -3.31157
+      "lat": 51.607174,
+      "lng": -0.556568
     },
     {
-      "name": "Bridge of Don",
-      "nation": "Scotland",
+      "name": "Hailsham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.1756156,
-      "lng": -2.0905805
+      "lat": 50.862823,
+      "lng": 0.273061
     },
     {
-      "name": "Newmachar",
-      "nation": "Scotland",
+      "name": "Milton Keynes",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.2666569,
-      "lng": -2.1912473
+      "lat": 52.04,
+      "lng": -0.759
     },
     {
-      "name": "Muirhead",
-      "nation": "Scotland",
+      "name": "Hucknall",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.4973583,
-      "lng": -3.0678975
+      "lat": 53.038363,
+      "lng": -1.203544
     },
     {
-      "name": "Moffat",
-      "nation": "Scotland",
+      "name": "Royton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.3332407,
-      "lng": -3.444357
+      "lat": 53.565249,
+      "lng": -2.123609
     },
     {
-      "name": "Langholm",
-      "nation": "Scotland",
+      "name": "Evesham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.15059,
-      "lng": -2.998331
+      "lat": 52.094016,
+      "lng": -1.948308
     },
     {
-      "name": "Erskine",
-      "nation": "Scotland",
+      "name": "Cradley Heath",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.904212,
-      "lng": -4.449233
+      "lat": 52.469443,
+      "lng": -2.090705
     },
     {
-      "name": "Stonehaven",
-      "nation": "Scotland",
+      "name": "Hazel Grove",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.9640234,
-      "lng": -2.2087993
+      "lat": 53.377467,
+      "lng": -2.122151
     },
     {
-      "name": "Paisley",
-      "nation": "Scotland",
+      "name": "Lichfield",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.846,
-      "lng": -4.424
+      "lat": 52.68437,
+      "lng": -1.827529
     },
     {
-      "name": "Dunfermline",
-      "nation": "Scotland",
+      "name": "Preston",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.0713724,
-      "lng": -3.4616183
+      "lat": 53.763,
+      "lng": -2.703
     },
     {
-      "name": "Cambuslang",
-      "nation": "Scotland",
+      "name": "Saint Neots",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.8191936,
-      "lng": -4.1685904
+      "lat": 52.22758,
+      "lng": -0.270379
     },
     {
-      "name": "Coalburn",
-      "nation": "Scotland",
+      "name": "Lincoln",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.591941,
-      "lng": -3.889674
+      "lat": 53.234,
+      "lng": -0.538
     },
     {
-      "name": "Glenboig",
-      "nation": "Scotland",
+      "name": "King's Lynn",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.8934973,
-      "lng": -4.0457383
+      "lat": 52.753867,
+      "lng": 0.395477
     },
     {
-      "name": "Motherwell",
-      "nation": "Scotland",
+      "name": "Friskney",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.7893512,
-      "lng": -3.9904173
+      "lat": 53.050851,
+      "lng": 0.228897
     },
     {
-      "name": "Allanton",
-      "nation": "Scotland",
+      "name": "Kingswinford",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.7819164,
-      "lng": -2.2158486
+      "lat": 52.4967692,
+      "lng": -2.1661721
     },
     {
-      "name": "Eaglesham",
-      "nation": "Scotland",
+      "name": "Yetminster",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.7407281,
-      "lng": -4.2738525
+      "lat": 50.890366,
+      "lng": -2.569639
     },
     {
-      "name": "Bellshill",
-      "nation": "Scotland",
+      "name": "Elstree",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.8189311,
-      "lng": -4.0225794
+      "lat": 51.643773,
+      "lng": -0.298935
     },
     {
-      "name": "Hamilton",
-      "nation": "Scotland",
+      "name": "New Addington",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.7759095,
-      "lng": -4.033442
+      "lat": 51.342541,
+      "lng": -0.016292
     },
     {
-      "name": "Kinglassie",
-      "nation": "Scotland",
+      "name": "Mevagissey",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.1736338,
-      "lng": -3.2428208
+      "lat": 50.2703522,
+      "lng": -4.7873201
     },
     {
-      "name": "Torrance",
-      "nation": "Scotland",
+      "name": "Honiton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.9397848,
-      "lng": -4.2113894
+      "lat": 50.799686,
+      "lng": -3.189088
     },
     {
-      "name": "Dornoch",
-      "nation": "Scotland",
+      "name": "Taunton",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.879695,
-      "lng": -4.027887
+      "lat": 51.015,
+      "lng": -3.107
     },
     {
-      "name": "Falkirk",
-      "nation": "Scotland",
+      "name": "Leek",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.001,
-      "lng": -3.784
+      "lat": 53.105764,
+      "lng": -2.024284
     },
     {
-      "name": "Crossgates",
-      "nation": "Scotland",
+      "name": "Thatcham",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.0849176,
-      "lng": -3.3757208
+      "lat": 51.4024177,
+      "lng": -1.257412
     },
     {
-      "name": "Peebles",
-      "nation": "Scotland",
+      "name": "Whitchurch",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.651755,
-      "lng": -3.188546
+      "lat": 52.969273,
+      "lng": -2.683953
     },
     {
-      "name": "Maybole",
-      "nation": "Scotland",
+      "name": "Irlam",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.3550738,
-      "lng": -4.6801392
+      "lat": 53.448808,
+      "lng": -2.42238
     },
     {
-      "name": "Blairgowrie and Rattray",
-      "nation": "Scotland",
+      "name": "Failsworth",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 56.5927172,
-      "lng": -3.3389425
+      "lat": 53.50781,
+      "lng": -2.161864
     },
     {
-      "name": "Portlethen",
-      "nation": "Scotland",
+      "name": "Alsager",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 57.061466,
-      "lng": -2.129707
+      "lat": 53.0960614,
+      "lng": -2.3046307
     },
     {
-      "name": "Irvine",
-      "nation": "Scotland",
+      "name": "Whitefield",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.6131309,
-      "lng": -4.6696399
+      "lat": 53.553368,
+      "lng": -2.296902
     },
     {
-      "name": "West Calder",
-      "nation": "Scotland",
+      "name": "Monmouth",
+      "nation": "Wales",
       "score_90d": 0,
-      "lat": 55.8537711,
-      "lng": -3.566816
+      "lat": 51.8098882,
+      "lng": -2.7160441
     },
     {
-      "name": "Stonehouse",
-      "nation": "Scotland",
+      "name": "Colchester",
+      "nation": "England",
+      "score_90d": 0,
+      "lat": 51.889,
+      "lng": 0.903
+    },
+    {
+      "name": "Worcester",
+      "nation": "England",
+      "score_90d": 0,
+      "lat": 52.192,
+      "lng": -2.22
+    },
+    {
+      "name": "Royal Wootton Bassett",
+      "nation": "England",
+      "score_90d": 0,
+      "lat": 51.5417946,
+      "lng": -1.9047369
+    },
+    {
+      "name": "Braunton",
+      "nation": "England",
+      "score_90d": 0,
+      "lat": 51.107248,
+      "lng": -4.175323
+    },
+    {
+      "name": "Isleham",
+      "nation": "England",
+      "score_90d": 0,
+      "lat": 52.355008,
+      "lng": 0.395806
+    },
+    {
+      "name": "Letchworth Garden City",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 55.6982283,
-      "lng": -3.9813873
+      "lat": 51.979498,
+      "lng": -0.229461
     },
     {
-      "name": "Dingwall",
+      "name": "Balmullo",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 57.5954797,
-      "lng": -4.4284337
+      "lat": 56.377278,
+      "lng": -2.926939
     },
     {
-      "name": "Glasgow",
+      "name": "Heathhall",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.864,
-      "lng": -4.252
+      "lat": 55.0961464,
+      "lng": -3.5773549
     },
     {
       "name": "Aberfeldy",
@@ -1612,39 +1157,32 @@
       "lng": -3.86509
     },
     {
-      "name": "Glenmavis",
+      "name": "Rothesay",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.8864105,
-      "lng": -3.9958428
+      "lat": 55.837308,
+      "lng": -5.052244
     },
     {
-      "name": "Balerno",
+      "name": "Lennoxtown",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.8839143,
-      "lng": -3.3387606
+      "lat": 55.973149,
+      "lng": -4.199243
     },
     {
-      "name": "Edinburgh",
+      "name": "Laurieston",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.953,
-      "lng": -3.189
+      "lat": 55.8507965,
+      "lng": -4.2564398
     },
     {
-      "name": "Roslin",
+      "name": "Lanark",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.8573199,
-      "lng": -3.1645521
-    },
-    {
-      "name": "Livingston",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.883,
-      "lng": -3.516
+      "lat": 55.673627,
+      "lng": -3.778036
     },
     {
       "name": "Tarland",
@@ -1654,81 +1192,18 @@
       "lng": -2.858866
     },
     {
-      "name": "Killearn",
+      "name": "Turriff",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 56.0440105,
-      "lng": -4.372733
+      "lat": 57.537482,
+      "lng": -2.4640839
     },
     {
-      "name": "Barrhead",
+      "name": "Balfron",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.8011027,
-      "lng": -4.3899826
-    },
-    {
-      "name": "Drumnadrochit",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.3362302,
-      "lng": -4.479799
-    },
-    {
-      "name": "Aberdeen",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.15,
-      "lng": -2.094
-    },
-    {
-      "name": "Inverness",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.478,
-      "lng": -4.224
-    },
-    {
-      "name": "Cumbernauld",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.9477764,
-      "lng": -3.9882568
-    },
-    {
-      "name": "Pitlochry",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.701969,
-      "lng": -3.7306846
-    },
-    {
-      "name": "Dundee",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.462,
-      "lng": -2.97
-    },
-    {
-      "name": "Wick",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 50.609,
-      "lng": -2.995
-    },
-    {
-      "name": "Coatbridge",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.862489,
-      "lng": -4.025989
-    },
-    {
-      "name": "East Kilbride",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.7605737,
-      "lng": -4.177663
+      "lat": 56.0680711,
+      "lng": -4.3356705
     },
     {
       "name": "Beauly",
@@ -1738,25 +1213,11 @@
       "lng": -4.4598354
     },
     {
-      "name": "Kirkcudbright",
-      "nation": "Scotland",
+      "name": "Wick",
+      "nation": "England",
       "score_90d": 0,
-      "lat": 54.8352482,
-      "lng": -4.0543927
-    },
-    {
-      "name": "Strathaven",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.676514,
-      "lng": -4.065824
-    },
-    {
-      "name": "Uphall",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.9190379,
-      "lng": -3.5019033
+      "lat": 50.609,
+      "lng": -2.995
     },
     {
       "name": "Gretna",
@@ -1766,74 +1227,18 @@
       "lng": -3.0669404
     },
     {
-      "name": "Helensburgh",
+      "name": "Kinloss",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 56.0033464,
-      "lng": -4.7342935
+      "lat": 57.634864,
+      "lng": -3.5702598
     },
     {
-      "name": "Mauchline",
+      "name": "Cupar",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.5159992,
-      "lng": -4.3790696
-    },
-    {
-      "name": "Aboyne",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.076583,
-      "lng": -2.779152
-    },
-    {
-      "name": "Armadale",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.066008,
-      "lng": -5.898656
-    },
-    {
-      "name": "Turriff",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.537482,
-      "lng": -2.4640839
-    },
-    {
-      "name": "Longforgan",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.4571784,
-      "lng": -3.1199524
-    },
-    {
-      "name": "Dunlop",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.7119142,
-      "lng": -4.5323997
-    },
-    {
-      "name": "Camelon",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.0062328,
-      "lng": -3.8183922
-    },
-    {
-      "name": "Bothwell",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.802655,
-      "lng": -4.067696
-    },
-    {
-      "name": "Lerwick",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 60.153111,
-      "lng": -1.142707
+      "lat": 56.3193913,
+      "lng": -3.0116545
     },
     {
       "name": "Mintlaw",
@@ -1843,55 +1248,6 @@
       "lng": -2.0008451
     },
     {
-      "name": "Kilbirnie",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.7551369,
-      "lng": -4.6854587
-    },
-    {
-      "name": "Ellon",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.365049,
-      "lng": -2.0710305
-    },
-    {
-      "name": "Eyemouth",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.8722469,
-      "lng": -2.0893924
-    },
-    {
-      "name": "Stirling",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.12,
-      "lng": -3.937
-    },
-    {
-      "name": "Howwood",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.810572,
-      "lng": -4.562509
-    },
-    {
-      "name": "Peterhead",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.5052909,
-      "lng": -1.7813194
-    },
-    {
-      "name": "Bridge of Allan",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.1550362,
-      "lng": -3.9480672
-    },
-    {
       "name": "Port Seton",
       "nation": "Scotland",
       "score_90d": 0,
@@ -1899,207 +1255,74 @@
       "lng": -2.9515817
     },
     {
-      "name": "Maddiston",
+      "name": "Mid Calder",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.9718953,
-      "lng": -3.700389
+      "lat": 55.890345,
+      "lng": -3.482052
     },
     {
-      "name": "Alloa",
+      "name": "Longniddry",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 56.1156137,
-      "lng": -3.7922423
+      "lat": 55.9762365,
+      "lng": -2.8886468
     },
     {
-      "name": "Lesmahagow",
+      "name": "Lundin Links",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.6391875,
-      "lng": -3.8865415
+      "lat": 56.2126211,
+      "lng": -2.9544147
     },
     {
-      "name": "Carluke",
+      "name": "Portree",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.73432,
-      "lng": -3.838255
+      "lat": 57.4130532,
+      "lng": -6.194446
     },
     {
-      "name": "Danderhall",
+      "name": "Ladybank",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.9139849,
-      "lng": -3.1104118
+      "lat": 56.274246,
+      "lng": -3.121595
     },
     {
-      "name": "Bonnyrigg",
+      "name": "Catrine",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.875119,
-      "lng": -3.105908
+      "lat": 55.5043269,
+      "lng": -4.3318299
     },
     {
-      "name": "Kilwinning",
+      "name": "West Calder",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.654005,
-      "lng": -4.699201
+      "lat": 55.8537711,
+      "lng": -3.566816
     },
     {
-      "name": "Dumbarton",
+      "name": "Kemnay",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.9432443,
-      "lng": -4.5708479
+      "lat": 57.2348184,
+      "lng": -2.4462028
     },
     {
-      "name": "Dunbar",
+      "name": "Pitlochry",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 56.002139,
-      "lng": -2.515824
+      "lat": 56.701969,
+      "lng": -3.7306846
     },
     {
-      "name": "Bishopton",
+      "name": "Insch",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.902358,
-      "lng": -4.5008
-    },
-    {
-      "name": "Dyce",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 57.2057069,
-      "lng": -2.1926918
-    },
-    {
-      "name": "Stewarton",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.68208,
-      "lng": -4.518166
-    },
-    {
-      "name": "Kirkwall",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 58.981605,
-      "lng": -2.960369
-    },
-    {
-      "name": "Port Glasgow",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.934286,
-      "lng": -4.689854
-    },
-    {
-      "name": "Kilmaurs",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.6371026,
-      "lng": -4.5305498
-    },
-    {
-      "name": "Denny",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.0237411,
-      "lng": -3.9081978
-    },
-    {
-      "name": "Alexandria",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.9878736,
-      "lng": -4.5822088
-    },
-    {
-      "name": "Coldstream",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.6511811,
-      "lng": -2.252957
-    },
-    {
-      "name": "Glenrothes",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.1961905,
-      "lng": -3.1716324
-    },
-    {
-      "name": "Inchinnan",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.891458,
-      "lng": -4.437219
-    },
-    {
-      "name": "Winchburgh",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.9601601,
-      "lng": -3.4664354
-    },
-    {
-      "name": "Troon",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.5437893,
-      "lng": -4.663906
-    },
-    {
-      "name": "Dumfries",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.0691831,
-      "lng": -3.6106856
-    },
-    {
-      "name": "Kilmarnock",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.611,
-      "lng": -4.495
-    },
-    {
-      "name": "Clarkston",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.7894597,
-      "lng": -4.2757616
-    },
-    {
-      "name": "Greenock",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.9473423,
-      "lng": -4.7564721
-    },
-    {
-      "name": "Perth",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.395,
-      "lng": -3.437
-    },
-    {
-      "name": "Saint Boswells",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 55.571251,
-      "lng": -2.643144
-    },
-    {
-      "name": "Auchterarder",
-      "nation": "Scotland",
-      "score_90d": 0,
-      "lat": 56.2963188,
-      "lng": -3.7065827
+      "lat": 57.3433947,
+      "lng": -2.6120391
     },
     {
       "name": "Wishaw",
@@ -2109,39 +1332,95 @@
       "lng": -3.918413
     },
     {
-      "name": "Gorebridge",
+      "name": "Lerwick",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.8399603,
-      "lng": -3.0461111
+      "lat": 60.153111,
+      "lng": -1.142707
     },
     {
-      "name": "Bearsden",
+      "name": "Bridge of Allan",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.920461,
-      "lng": -4.333205
+      "lat": 56.1550362,
+      "lng": -3.9480672
     },
     {
-      "name": "Bathgate",
+      "name": "Newport-on-Tay",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.9009224,
-      "lng": -3.6414828
+      "lat": 56.4397014,
+      "lng": -2.9416726
     },
     {
-      "name": "Cullen",
+      "name": "Kennoway",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 57.6911126,
-      "lng": -2.8195913
+      "lat": 56.2114871,
+      "lng": -3.0490999
     },
     {
-      "name": "Dollar",
+      "name": "Port Glasgow",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 56.1628355,
-      "lng": -3.6740886
+      "lat": 55.934286,
+      "lng": -4.689854
+    },
+    {
+      "name": "Newton Stewart",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 54.959045,
+      "lng": -4.4836737
+    },
+    {
+      "name": "Allanton",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7819164,
+      "lng": -2.2158486
+    },
+    {
+      "name": "Milngavie",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9410791,
+      "lng": -4.3178027
+    },
+    {
+      "name": "Fraserburgh",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.6935974,
+      "lng": -2.0051497
+    },
+    {
+      "name": "Dyce",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.2057069,
+      "lng": -2.1926918
+    },
+    {
+      "name": "East Calder",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.894922,
+      "lng": -3.46425
+    },
+    {
+      "name": "Rosyth",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.038871,
+      "lng": -3.420654
+    },
+    {
+      "name": "Kilsyth",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9765389,
+      "lng": -4.0559704
     },
     {
       "name": "Buckhaven",
@@ -2151,6 +1430,657 @@
       "lng": -3.033397
     },
     {
+      "name": "Kilbirnie",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7551369,
+      "lng": -4.6854587
+    },
+    {
+      "name": "Bishopbriggs",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9039668,
+      "lng": -4.2245231
+    },
+    {
+      "name": "Uddingston",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.8189907,
+      "lng": -4.0821743
+    },
+    {
+      "name": "Arbroath",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.558673,
+      "lng": -2.581567
+    },
+    {
+      "name": "Maddiston",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9718953,
+      "lng": -3.700389
+    },
+    {
+      "name": "Saltcoats",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6332429,
+      "lng": -4.7887547
+    },
+    {
+      "name": "Monifieth",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.481796,
+      "lng": -2.8180074
+    },
+    {
+      "name": "Bathgate",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9009224,
+      "lng": -3.6414828
+    },
+    {
+      "name": "Eaglesham",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7407281,
+      "lng": -4.2738525
+    },
+    {
+      "name": "Moffat",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.3332407,
+      "lng": -3.444357
+    },
+    {
+      "name": "Westhill",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.4733664,
+      "lng": -4.1411194
+    },
+    {
+      "name": "Kinglassie",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.1736338,
+      "lng": -3.2428208
+    },
+    {
+      "name": "Kirkintilloch",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.938391,
+      "lng": -4.154905
+    },
+    {
+      "name": "Stonehouse",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6982283,
+      "lng": -3.9813873
+    },
+    {
+      "name": "Dunfermline",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0713724,
+      "lng": -3.4616183
+    },
+    {
+      "name": "Pencaitland",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.911207,
+      "lng": -2.891473
+    },
+    {
+      "name": "Cardross",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9602378,
+      "lng": -4.652967
+    },
+    {
+      "name": "Blairgowrie and Rattray",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.5927172,
+      "lng": -3.3389425
+    },
+    {
+      "name": "Monkton",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.516418,
+      "lng": -4.602795
+    },
+    {
+      "name": "Kilmarnock",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.611,
+      "lng": -4.495
+    },
+    {
+      "name": "Cumbernauld",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9477764,
+      "lng": -3.9882568
+    },
+    {
+      "name": "Clydebank",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9026837,
+      "lng": -4.4034151
+    },
+    {
+      "name": "Kirkcaldy",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.1110218,
+      "lng": -3.1582296
+    },
+    {
+      "name": "Crossgates",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0849176,
+      "lng": -3.3757208
+    },
+    {
+      "name": "Dollar",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.1628355,
+      "lng": -3.6740886
+    },
+    {
+      "name": "Glenboig",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.8934973,
+      "lng": -4.0457383
+    },
+    {
+      "name": "Glenmavis",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.8864105,
+      "lng": -3.9958428
+    },
+    {
+      "name": "Ballater",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.049506,
+      "lng": -3.040517
+    },
+    {
+      "name": "Barrhead",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.8011027,
+      "lng": -4.3899826
+    },
+    {
+      "name": "Hamilton",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7759095,
+      "lng": -4.033442
+    },
+    {
+      "name": "Paisley",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.846,
+      "lng": -4.424
+    },
+    {
+      "name": "Helensburgh",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0033464,
+      "lng": -4.7342935
+    },
+    {
+      "name": "Balerno",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.8839143,
+      "lng": -3.3387606
+    },
+    {
+      "name": "Douglas",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.556821,
+      "lng": -3.848002
+    },
+    {
+      "name": "Peebles",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.651755,
+      "lng": -3.188546
+    },
+    {
+      "name": "Bellshill",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.8189311,
+      "lng": -4.0225794
+    },
+    {
+      "name": "Portlethen",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.061466,
+      "lng": -2.129707
+    },
+    {
+      "name": "Livingston",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.883,
+      "lng": -3.516
+    },
+    {
+      "name": "Glasgow",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.864,
+      "lng": -4.252
+    },
+    {
+      "name": "Irvine",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6131309,
+      "lng": -4.6696399
+    },
+    {
+      "name": "Brodick",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.577516,
+      "lng": -5.150686
+    },
+    {
+      "name": "Kelso",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.5983788,
+      "lng": -2.4338366
+    },
+    {
+      "name": "Edinburgh",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.953,
+      "lng": -3.189
+    },
+    {
+      "name": "Inverness",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.478,
+      "lng": -4.224
+    },
+    {
+      "name": "Kinghorn",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.070737,
+      "lng": -3.174228
+    },
+    {
+      "name": "Culloden",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.4891455,
+      "lng": -4.1348941
+    },
+    {
+      "name": "Dundee",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.462,
+      "lng": -2.97
+    },
+    {
+      "name": "Lochmaben",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.1288756,
+      "lng": -3.441277
+    },
+    {
+      "name": "Kintore",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.2369921,
+      "lng": -2.3455269
+    },
+    {
+      "name": "Dalgety Bay",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0422731,
+      "lng": -3.367249
+    },
+    {
+      "name": "Prestonpans",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.959395,
+      "lng": -2.98424
+    },
+    {
+      "name": "Howwood",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.810572,
+      "lng": -4.562509
+    },
+    {
+      "name": "Aberdeen",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.15,
+      "lng": -2.094
+    },
+    {
+      "name": "Kirkmuirhill",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6661502,
+      "lng": -3.9197243
+    },
+    {
+      "name": "Peterculter",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.0961144,
+      "lng": -2.2674497
+    },
+    {
+      "name": "Bonnyrigg",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.875119,
+      "lng": -3.105908
+    },
+    {
+      "name": "Sandbank",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9809199,
+      "lng": -4.9478478
+    },
+    {
+      "name": "Dumbarton",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9432443,
+      "lng": -4.5708479
+    },
+    {
+      "name": "Ellon",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.365049,
+      "lng": -2.0710305
+    },
+    {
+      "name": "Biggar",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6244917,
+      "lng": -3.5215795
+    },
+    {
+      "name": "Duns",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.777842,
+      "lng": -2.343848
+    },
+    {
+      "name": "Inverkeithing",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0308767,
+      "lng": -3.3977498
+    },
+    {
+      "name": "Peterhead",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.5052909,
+      "lng": -1.7813194
+    },
+    {
+      "name": "Lesmahagow",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6391875,
+      "lng": -3.8865415
+    },
+    {
+      "name": "Lochgelly",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.1348998,
+      "lng": -3.3134751
+    },
+    {
+      "name": "Dunlop",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7119142,
+      "lng": -4.5323997
+    },
+    {
+      "name": "Bo'ness",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.017687,
+      "lng": -3.60736
+    },
+    {
+      "name": "Innerleithen",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.6190744,
+      "lng": -3.0633843
+    },
+    {
+      "name": "Newburgh",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.319409,
+      "lng": -2.003677
+    },
+    {
+      "name": "Kirkwall",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 58.981605,
+      "lng": -2.960369
+    },
+    {
+      "name": "Alexandria",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9878736,
+      "lng": -4.5822088
+    },
+    {
+      "name": "Grangemouth",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0189027,
+      "lng": -3.7230303
+    },
+    {
+      "name": "Abernethy",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.3327064,
+      "lng": -3.31157
+    },
+    {
+      "name": "Falkirk",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.001,
+      "lng": -3.784
+    },
+    {
+      "name": "Garelochhead",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.0802337,
+      "lng": -4.8253592
+    },
+    {
+      "name": "Winchburgh",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9601601,
+      "lng": -3.4664354
+    },
+    {
+      "name": "Kirriemuir",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.6731057,
+      "lng": -3.0043927
+    },
+    {
+      "name": "Dumfries",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.0691831,
+      "lng": -3.6106856
+    },
+    {
+      "name": "Inverurie",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.2839493,
+      "lng": -2.3742854
+    },
+    {
+      "name": "Thornhill",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.2406579,
+      "lng": -3.7649206
+    },
+    {
+      "name": "Newmains",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7828371,
+      "lng": -3.8790785
+    },
+    {
+      "name": "Bothwell",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.802655,
+      "lng": -4.067696
+    },
+    {
+      "name": "Armadale",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.066008,
+      "lng": -5.898656
+    },
+    {
+      "name": "Invergordon",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.6884029,
+      "lng": -4.1692103
+    },
+    {
+      "name": "Erskine",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.904212,
+      "lng": -4.449233
+    },
+    {
+      "name": "Largs",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7948829,
+      "lng": -4.8695014
+    },
+    {
+      "name": "Clarkston",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.7894597,
+      "lng": -4.2757616
+    },
+    {
+      "name": "East Linton",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.9871488,
+      "lng": -2.6628247
+    },
+    {
+      "name": "Auchterarder",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.2963188,
+      "lng": -3.7065827
+    },
+    {
+      "name": "Carluke",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.73432,
+      "lng": -3.838255
+    },
+    {
+      "name": "Stirling",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 56.12,
+      "lng": -3.937
+    },
+    {
+      "name": "Bearsden",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 55.920461,
+      "lng": -4.333205
+    },
+    {
+      "name": "Banff",
+      "nation": "Scotland",
+      "score_90d": 0,
+      "lat": 57.6645459,
+      "lng": -2.5217539
+    },
+    {
       "name": "Kinross",
       "nation": "Scotland",
       "score_90d": 0,
@@ -2158,158 +2088,158 @@
       "lng": -3.4214864
     },
     {
-      "name": "Fort William",
+      "name": "Forth",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 56.817826,
-      "lng": -5.110952
+      "lat": 55.765585,
+      "lng": -3.6882358
     },
     {
-      "name": "Stornoway",
+      "name": "Bishopton",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 58.2167659,
-      "lng": -6.3946962
+      "lat": 55.902358,
+      "lng": -4.5008
     },
     {
-      "name": "Larkhall",
+      "name": "Oldmeldrum",
       "nation": "Scotland",
       "score_90d": 0,
-      "lat": 55.7401064,
-      "lng": -3.9746052
+      "lat": 57.3350184,
+      "lng": -2.319738
     },
     {
-      "name": "Penllergaer",
-      "nation": "Wales",
+      "name": "East Kilbride",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.6712005,
-      "lng": -4.0084399
+      "lat": 55.7605737,
+      "lng": -4.177663
     },
     {
-      "name": "Tongwynlais",
-      "nation": "Wales",
+      "name": "Maybole",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.531743,
-      "lng": -3.251788
+      "lat": 55.3550738,
+      "lng": -4.6801392
     },
     {
-      "name": "Niwbwrch",
-      "nation": "Wales",
+      "name": "Danderhall",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 53.165651,
-      "lng": -4.3582469
+      "lat": 55.9139849,
+      "lng": -3.1104118
     },
     {
-      "name": "Cwmllynfell",
-      "nation": "Wales",
+      "name": "Dunbar",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.798994,
-      "lng": -3.82057
+      "lat": 56.002139,
+      "lng": -2.515824
     },
     {
-      "name": "Whitland",
-      "nation": "Wales",
+      "name": "Ballingry",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.8179002,
-      "lng": -4.60975
+      "lat": 56.1647569,
+      "lng": -3.325291
     },
     {
-      "name": "Bishopston",
-      "nation": "Wales",
+      "name": "Inchinnan",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.5785703,
-      "lng": -4.0531985
+      "lat": 55.891458,
+      "lng": -4.437219
     },
     {
-      "name": "Cymmer",
-      "nation": "Wales",
+      "name": "Longforgan",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.607807,
-      "lng": -3.409634
+      "lat": 56.4571784,
+      "lng": -3.1199524
     },
     {
-      "name": "Llanfairfechan",
-      "nation": "Wales",
+      "name": "Saint Andrews",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 53.2531977,
-      "lng": -3.9750615
+      "lat": 56.3403678,
+      "lng": -2.795044
     },
     {
-      "name": "Llangefni",
-      "nation": "Wales",
+      "name": "Greenock",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 53.2560986,
-      "lng": -4.3114568
+      "lat": 55.9473423,
+      "lng": -4.7564721
     },
     {
-      "name": "Fforest-fach",
-      "nation": "Wales",
+      "name": "Motherwell",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.6480336,
-      "lng": -3.9856602
+      "lat": 55.7893512,
+      "lng": -3.9904173
     },
     {
-      "name": "Kidwelly",
-      "nation": "Wales",
+      "name": "Kilwinning",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.7363873,
-      "lng": -4.3062309
+      "lat": 55.654005,
+      "lng": -4.699201
     },
     {
-      "name": "Usk",
-      "nation": "Wales",
+      "name": "Whitburn",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.7045076,
-      "lng": -2.9026437
+      "lat": 55.866782,
+      "lng": -3.684901
     },
     {
-      "name": "Caernarfon",
-      "nation": "Wales",
+      "name": "Coldstream",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 53.1394364,
-      "lng": -4.2769751
+      "lat": 55.6511811,
+      "lng": -2.252957
     },
     {
-      "name": "Llandrindod Wells",
-      "nation": "Wales",
+      "name": "Lhanbryde",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 52.240522,
-      "lng": -3.379361
+      "lat": 57.6355473,
+      "lng": -3.2163153
     },
     {
-      "name": "Raglan",
-      "nation": "Wales",
+      "name": "Letham",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.765054,
-      "lng": -2.85406
+      "lat": 56.6288329,
+      "lng": -2.7695401
     },
     {
-      "name": "Brecon",
-      "nation": "Wales",
+      "name": "Gorebridge",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.9472048,
-      "lng": -3.391696
+      "lat": 55.8399603,
+      "lng": -3.0461111
     },
     {
-      "name": "Ynysybwl",
-      "nation": "Wales",
+      "name": "Newmachar",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 51.6387679,
-      "lng": -3.3590171
+      "lat": 57.2666569,
+      "lng": -2.1912473
     },
     {
-      "name": "Abertridwr",
-      "nation": "Wales",
+      "name": "Glenrothes",
+      "nation": "Scotland",
       "score_90d": 0,
-      "lat": 52.760048,
-      "lng": -3.434
+      "lat": 56.1961905,
+      "lng": -3.1716324
     },
     {
-      "name": "Cross Hands",
+      "name": "Crofty",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.7949672,
-      "lng": -4.08594
+      "lat": 51.635465,
+      "lng": -4.129858
     },
     {
       "name": "Ystalyfera",
@@ -2319,354 +2249,18 @@
       "lng": -3.7853362
     },
     {
-      "name": "Solva",
+      "name": "Llandrindod Wells",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.8735554,
-      "lng": -5.1979167
+      "lat": 52.240522,
+      "lng": -3.379361
     },
     {
-      "name": "Greenfield",
+      "name": "Whitland",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 53.288492,
-      "lng": -3.209983
-    },
-    {
-      "name": "Newcastle Emlyn",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.039014,
-      "lng": -4.468914
-    },
-    {
-      "name": "Cwmafan",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6130794,
-      "lng": -3.7626552
-    },
-    {
-      "name": "Llandeilo",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.8853935,
-      "lng": -3.9925144
-    },
-    {
-      "name": "Llanbradach",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.604107,
-      "lng": -3.233052
-    },
-    {
-      "name": "Tregarth",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1902945,
-      "lng": -4.0904847
-    },
-    {
-      "name": "Gwersyllt",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.0732616,
-      "lng": -3.0194675
-    },
-    {
-      "name": "Morriston",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6667495,
-      "lng": -3.9243273
-    },
-    {
-      "name": "Pontllanfraith",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6538727,
-      "lng": -3.1941208
-    },
-    {
-      "name": "Rhosllanerchrugog",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.0127346,
-      "lng": -3.059416
-    },
-    {
-      "name": "Aberteifi",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.083997,
-      "lng": -4.660422
-    },
-    {
-      "name": "Llanidloes",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.4482359,
-      "lng": -3.5410891
-    },
-    {
-      "name": "Aberkenfig",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5410988,
-      "lng": -3.5974384
-    },
-    {
-      "name": "Resolven",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7110541,
-      "lng": -3.6955499
-    },
-    {
-      "name": "Treorchy",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6610568,
-      "lng": -3.5041501
-    },
-    {
-      "name": "Pembroke Dock",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6937732,
-      "lng": -4.9411056
-    },
-    {
-      "name": "Rhos",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.0127346,
-      "lng": -3.059416
-    },
-    {
-      "name": "Tonypandy",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6246695,
-      "lng": -3.4595279
-    },
-    {
-      "name": "Porthcawl",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.479556,
-      "lng": -3.70407
-    },
-    {
-      "name": "Rhayader",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.2995285,
-      "lng": -3.5099938
-    },
-    {
-      "name": "Rhuddlan",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2914745,
-      "lng": -3.4655568
-    },
-    {
-      "name": "Blaenavon",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7728191,
-      "lng": -3.0843833
-    },
-    {
-      "name": "Dyserth",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.3004802,
-      "lng": -3.4130545
-    },
-    {
-      "name": "Brynmawr",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7982408,
-      "lng": -3.1740109
-    },
-    {
-      "name": "Penarth",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.4357312,
-      "lng": -3.175096
-    },
-    {
-      "name": "Rogerstone",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.591707,
-      "lng": -3.0546846
-    },
-    {
-      "name": "Lampeter",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.1130523,
-      "lng": -4.078761
-    },
-    {
-      "name": "Holywell",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2714061,
-      "lng": -3.2212991
-    },
-    {
-      "name": "Caerphilly",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6723809,
-      "lng": -3.1783938
-    },
-    {
-      "name": "Conwy",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1460931,
-      "lng": -3.7599202
-    },
-    {
-      "name": "Pontardawe",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.721986,
-      "lng": -3.848878
-    },
-    {
-      "name": "Ystradgynlais",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.777311,
-      "lng": -3.758499
-    },
-    {
-      "name": "Abertillery",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7299485,
-      "lng": -3.1359867
-    },
-    {
-      "name": "Ferryside",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7671929,
-      "lng": -4.3685183
-    },
-    {
-      "name": "Aberdare",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.713353,
-      "lng": -3.445555
-    },
-    {
-      "name": "Pontyberem",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7782395,
-      "lng": -4.1748134
-    },
-    {
-      "name": "Creigiau",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5241838,
-      "lng": -3.3247038
-    },
-    {
-      "name": "Sealand",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2144555,
-      "lng": -2.9956689
-    },
-    {
-      "name": "Blackwood",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6663189,
-      "lng": -3.1974329
-    },
-    {
-      "name": "Bassaleg",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5766335,
-      "lng": -3.0480378
-    },
-    {
-      "name": "Glyncorrwg",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6796234,
-      "lng": -3.6273026
-    },
-    {
-      "name": "Port Talbot",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5952353,
-      "lng": -3.7824148
-    },
-    {
-      "name": "Wernffrwd",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6264492,
-      "lng": -4.1453457
-    },
-    {
-      "name": "Bedlinog",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.702558,
-      "lng": -3.313794
-    },
-    {
-      "name": "Llanrwst",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1415318,
-      "lng": -3.7939311
-    },
-    {
-      "name": "Aberdulais",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6791431,
-      "lng": -3.7794145
-    },
-    {
-      "name": "Prestatyn",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.3345598,
-      "lng": -3.4029487
-    },
-    {
-      "name": "Efail Isaf",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5515232,
-      "lng": -3.3227515
-    },
-    {
-      "name": "Skewen",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6570639,
-      "lng": -3.8469047
+      "lat": 51.8179002,
+      "lng": -4.60975
     },
     {
       "name": "Treharris",
@@ -2676,39 +2270,228 @@
       "lng": -3.3058374
     },
     {
-      "name": "Tenby",
+      "name": "Cwmllynfell",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.6715576,
-      "lng": -4.7011849
+      "lat": 51.798994,
+      "lng": -3.82057
     },
     {
-      "name": "Clydach",
+      "name": "Abertillery",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.6964314,
-      "lng": -3.8916304
+      "lat": 51.7299485,
+      "lng": -3.1359867
     },
     {
-      "name": "Barry",
+      "name": "Rogerstone",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.4,
-      "lng": -3.268
+      "lat": 51.591707,
+      "lng": -3.0546846
     },
     {
-      "name": "Talgarth",
+      "name": "Penygroes",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.9964038,
-      "lng": -3.2323446
+      "lat": 53.0540164,
+      "lng": -4.2834874
     },
     {
-      "name": "Tonyrefail",
+      "name": "Llay",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.5832675,
-      "lng": -3.4311743
+      "lat": 53.0970796,
+      "lng": -2.9994725
+    },
+    {
+      "name": "Gaerwen",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2234878,
+      "lng": -4.2733853
+    },
+    {
+      "name": "Greenfield",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.288492,
+      "lng": -3.209983
+    },
+    {
+      "name": "Conwy",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1460931,
+      "lng": -3.7599202
+    },
+    {
+      "name": "Radyr",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5165903,
+      "lng": -3.2490261
+    },
+    {
+      "name": "Llantrisant",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5412874,
+      "lng": -3.3747857
+    },
+    {
+      "name": "Llandeilo",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.8853935,
+      "lng": -3.9925144
+    },
+    {
+      "name": "Kenfig Hill",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.532974,
+      "lng": -3.677711
+    },
+    {
+      "name": "Higher Kinnerton",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1439618,
+      "lng": -3.0034398
+    },
+    {
+      "name": "Johnston",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.755408,
+      "lng": -4.9970891
+    },
+    {
+      "name": "Treorchy",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6610568,
+      "lng": -3.5041501
+    },
+    {
+      "name": "Newport",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.589,
+      "lng": -2.998
+    },
+    {
+      "name": "Port Tennant",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6222941,
+      "lng": -3.9164987
+    },
+    {
+      "name": "Aberteifi",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.083997,
+      "lng": -4.660422
+    },
+    {
+      "name": "Carmarthen",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.857,
+      "lng": -4.311
+    },
+    {
+      "name": "Abercynon",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6448956,
+      "lng": -3.3283645
+    },
+    {
+      "name": "Newtown",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.5135785,
+      "lng": -3.314371
+    },
+    {
+      "name": "Hendy",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.714833,
+      "lng": -4.055137
+    },
+    {
+      "name": "Llangefni",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2560986,
+      "lng": -4.3114568
+    },
+    {
+      "name": "Pontyberem",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7782395,
+      "lng": -4.1748134
+    },
+    {
+      "name": "Prestatyn",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.3345598,
+      "lng": -3.4029487
+    },
+    {
+      "name": "Bedlinog",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.702558,
+      "lng": -3.313794
+    },
+    {
+      "name": "Rhoose",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.3871547,
+      "lng": -3.3494457
+    },
+    {
+      "name": "Abercarn",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.647975,
+      "lng": -3.125183
+    },
+    {
+      "name": "Sketty",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6182045,
+      "lng": -3.986351
+    },
+    {
+      "name": "Porth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6125883,
+      "lng": -3.4085863
+    },
+    {
+      "name": "Aberkenfig",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5410988,
+      "lng": -3.5974384
+    },
+    {
+      "name": "Gwersyllt",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.0732616,
+      "lng": -3.0194675
     },
     {
       "name": "Llanelli",
@@ -2718,18 +2501,207 @@
       "lng": -4.163
     },
     {
-      "name": "Gilfach Goch",
+      "name": "Holywell",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.593581,
-      "lng": -3.471397
+      "lat": 53.2714061,
+      "lng": -3.2212991
     },
     {
-      "name": "Kenfig Hill",
+      "name": "Llansanffraid Glan Conwy",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.532974,
-      "lng": -3.677711
+      "lat": 53.2683303,
+      "lng": -3.7944098
+    },
+    {
+      "name": "Llanrhaeadr-ym-Mochnant",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.8251536,
+      "lng": -3.3014351
+    },
+    {
+      "name": "Kidwelly",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7363873,
+      "lng": -4.3062309
+    },
+    {
+      "name": "Mold",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1666274,
+      "lng": -3.1414228
+    },
+    {
+      "name": "Bettws",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6108349,
+      "lng": -3.0281527
+    },
+    {
+      "name": "Barry",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4,
+      "lng": -3.268
+    },
+    {
+      "name": "Tenby",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6715576,
+      "lng": -4.7011849
+    },
+    {
+      "name": "Tongwynlais",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.531743,
+      "lng": -3.251788
+    },
+    {
+      "name": "Gorseinon",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.66938,
+      "lng": -4.041592
+    },
+    {
+      "name": "Ruabon",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.987131,
+      "lng": -3.041497
+    },
+    {
+      "name": "Tonyrefail",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5832675,
+      "lng": -3.4311743
+    },
+    {
+      "name": "Ystrad Mynach",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6418098,
+      "lng": -3.2373987
+    },
+    {
+      "name": "Neath",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6628422,
+      "lng": -3.8039117
+    },
+    {
+      "name": "Talgarth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.9964038,
+      "lng": -3.2323446
+    },
+    {
+      "name": "Penllergaer",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6712005,
+      "lng": -4.0084399
+    },
+    {
+      "name": "Maerdy",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.674585,
+      "lng": -3.485174
+    },
+    {
+      "name": "Caerphilly",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6723809,
+      "lng": -3.1783938
+    },
+    {
+      "name": "Ystradgynlais",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.777311,
+      "lng": -3.758499
+    },
+    {
+      "name": "Hirwaun",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7403304,
+      "lng": -3.512634
+    },
+    {
+      "name": "Pembroke Dock",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6937732,
+      "lng": -4.9411056
+    },
+    {
+      "name": "Risca",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.611954,
+      "lng": -3.096482
+    },
+    {
+      "name": "Drefach",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.023337,
+      "lng": -4.399215
+    },
+    {
+      "name": "Bassaleg",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5766335,
+      "lng": -3.0480378
+    },
+    {
+      "name": "Wernffrwd",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6264492,
+      "lng": -4.1453457
+    },
+    {
+      "name": "Wrexham",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.046,
+      "lng": -2.993
+    },
+    {
+      "name": "Efail Isaf",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5515232,
+      "lng": -3.3227515
+    },
+    {
+      "name": "Aberystwyth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.416,
+      "lng": -4.082
+    },
+    {
+      "name": "Bodelwyddan",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2705527,
+      "lng": -3.5129657
     },
     {
       "name": "Holt",
@@ -2746,207 +2718,25 @@
       "lng": -3.179
     },
     {
-      "name": "Llandudno",
+      "name": "Abertysswg",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 53.322475,
-      "lng": -3.8243251
+      "lat": 51.7425871,
+      "lng": -3.2601049
     },
     {
-      "name": "Aberystwyth",
+      "name": "Skewen",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.416,
-      "lng": -4.082
+      "lat": 51.6570639,
+      "lng": -3.8469047
     },
     {
-      "name": "Drefach",
+      "name": "Caernarfon",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.023337,
-      "lng": -4.399215
-    },
-    {
-      "name": "Abercynon",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6448956,
-      "lng": -3.3283645
-    },
-    {
-      "name": "Tregaron",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.220029,
-      "lng": -3.934281
-    },
-    {
-      "name": "Colwyn Bay",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2953269,
-      "lng": -3.7262534
-    },
-    {
-      "name": "Penygroes",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.0540164,
-      "lng": -4.2834874
-    },
-    {
-      "name": "Knighton",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.34435,
-      "lng": -3.049562
-    },
-    {
-      "name": "Saltney Ferry",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1804457,
-      "lng": -2.9459909
-    },
-    {
-      "name": "Mold",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1666274,
-      "lng": -3.1414228
-    },
-    {
-      "name": "Groeslon",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.0775016,
-      "lng": -4.2775957
-    },
-    {
-      "name": "West Cross",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5872191,
-      "lng": -4.0102932
-    },
-    {
-      "name": "Pembrey",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.687901,
-      "lng": -4.279667
-    },
-    {
-      "name": "Dowlais",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7625134,
-      "lng": -3.3555584
-    },
-    {
-      "name": "Mynydd Isa",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.167727,
-      "lng": -3.112172
-    },
-    {
-      "name": "Builth Wells",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.1493287,
-      "lng": -3.4058015
-    },
-    {
-      "name": "Rhos on Sea",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.3129676,
-      "lng": -3.7439749
-    },
-    {
-      "name": "Portskewett",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5904472,
-      "lng": -2.7262919
-    },
-    {
-      "name": "Ruthin",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1115513,
-      "lng": -3.3052405
-    },
-    {
-      "name": "Taff's Well",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5385771,
-      "lng": -3.2606612
-    },
-    {
-      "name": "Higher Kinnerton",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1439618,
-      "lng": -3.0034398
-    },
-    {
-      "name": "Abergavenny",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.8213212,
-      "lng": -3.0147935
-    },
-    {
-      "name": "Mountain Ash",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6821033,
-      "lng": -3.3764418
-    },
-    {
-      "name": "The Mumbles",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.572267,
-      "lng": -3.994503
-    },
-    {
-      "name": "Maesteg",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6091804,
-      "lng": -3.658015
-    },
-    {
-      "name": "Blaenau Ffestiniog",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.9945942,
-      "lng": -3.9379224
-    },
-    {
-      "name": "Brynna",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.5389249,
-      "lng": -3.4631462
-    },
-    {
-      "name": "Pen-y-fai",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.525366,
-      "lng": -3.595837
-    },
-    {
-      "name": "Old Colwyn",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2885433,
-      "lng": -3.7015251
+      "lat": 53.1394364,
+      "lng": -4.2769751
     },
     {
       "name": "Penyffordd",
@@ -2956,39 +2746,25 @@
       "lng": -3.0477811
     },
     {
-      "name": "Llanrhaeadr-ym-Mochnant",
+      "name": "Aberfan",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.8251536,
-      "lng": -3.3014351
+      "lat": 51.6916974,
+      "lng": -3.346164
     },
     {
-      "name": "Narberth",
+      "name": "Undy",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.7979622,
-      "lng": -4.7427383
+      "lat": 51.578415,
+      "lng": -2.8137776
     },
     {
-      "name": "Dinas Powys",
+      "name": "Troedyrhiw",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.4334895,
-      "lng": -3.213502
-    },
-    {
-      "name": "Nelson",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6512503,
-      "lng": -3.2827132
-    },
-    {
-      "name": "Porth",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6125883,
-      "lng": -3.4085863
+      "lat": 52.216685,
+      "lng": -3.9195013
     },
     {
       "name": "Glynneath",
@@ -2998,181 +2774,6 @@
       "lng": -3.61693
     },
     {
-      "name": "Cowbridge",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.4616852,
-      "lng": -3.4472705
-    },
-    {
-      "name": "Gwaun-Cae-Gurwen",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.789955,
-      "lng": -3.8808632
-    },
-    {
-      "name": "Rhyl",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.3207425,
-      "lng": -3.4907258
-    },
-    {
-      "name": "Hirwaun",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7403304,
-      "lng": -3.512634
-    },
-    {
-      "name": "Milford Haven",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7130946,
-      "lng": -5.0359395
-    },
-    {
-      "name": "Llay",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.0970796,
-      "lng": -2.9994725
-    },
-    {
-      "name": "Llansanffraid Glan Conwy",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2683303,
-      "lng": -3.7944098
-    },
-    {
-      "name": "Llangennech",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.696002,
-      "lng": -4.083475
-    },
-    {
-      "name": "Bryncethin",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.54764,
-      "lng": -3.568331
-    },
-    {
-      "name": "Ystrad Mynach",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6418098,
-      "lng": -3.2373987
-    },
-    {
-      "name": "Newtown",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 52.5135785,
-      "lng": -3.314371
-    },
-    {
-      "name": "Carmarthen",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.857,
-      "lng": -4.311
-    },
-    {
-      "name": "Denbigh",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.1853776,
-      "lng": -3.4178289
-    },
-    {
-      "name": "Tredegar",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.773256,
-      "lng": -3.246954
-    },
-    {
-      "name": "Connah's Quay",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2199037,
-      "lng": -3.0661782
-    },
-    {
-      "name": "Wrexham",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.046,
-      "lng": -2.993
-    },
-    {
-      "name": "Bon-y-maen",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6406601,
-      "lng": -3.9080659
-    },
-    {
-      "name": "Cwmbran",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6536438,
-      "lng": -3.0208217
-    },
-    {
-      "name": "Gorseinon",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.66938,
-      "lng": -4.041592
-    },
-    {
-      "name": "Pontypool",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.7016878,
-      "lng": -3.0405374
-    },
-    {
-      "name": "Letterston",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.9278455,
-      "lng": -4.9916123
-    },
-    {
-      "name": "Bangor",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.228,
-      "lng": -4.129
-    },
-    {
-      "name": "Broughton",
-      "nation": "England",
-      "score_90d": 0,
-      "lat": 53.5655669,
-      "lng": -0.5536713
-    },
-    {
-      "name": "Newport",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.589,
-      "lng": -2.998
-    },
-    {
-      "name": "Penlan",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 51.6476785,
-      "lng": -3.9633315
-    },
-    {
       "name": "Llangollen",
       "nation": "Wales",
       "score_90d": 0,
@@ -3180,25 +2781,172 @@
       "lng": -3.1711111
     },
     {
-      "name": "Monmouth",
+      "name": "Builth Wells",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.8098882,
-      "lng": -2.7160441
+      "lat": 52.1493287,
+      "lng": -3.4058015
     },
     {
-      "name": "Kerry",
+      "name": "Mayals",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.5025395,
-      "lng": -3.2573033
+      "lat": 51.5938097,
+      "lng": -4.0099331
     },
     {
-      "name": "Bodelwyddan",
+      "name": "Abergele",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 53.2705527,
-      "lng": -3.5129657
+      "lat": 53.2840692,
+      "lng": -3.5810655
+    },
+    {
+      "name": "Ruthin",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1115513,
+      "lng": -3.3052405
+    },
+    {
+      "name": "Birchgrove",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.521535,
+      "lng": -3.20246
+    },
+    {
+      "name": "Solva",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.8735554,
+      "lng": -5.1979167
+    },
+    {
+      "name": "Groeslon",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.0775016,
+      "lng": -4.2775957
+    },
+    {
+      "name": "Killay",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6195821,
+      "lng": -4.0188081
+    },
+    {
+      "name": "Llandudno Junction",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2871333,
+      "lng": -3.8105036
+    },
+    {
+      "name": "Brymbo",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.0766362,
+      "lng": -3.0607814
+    },
+    {
+      "name": "New Quay",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.214003,
+      "lng": -4.360321
+    },
+    {
+      "name": "Rhos",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.0127346,
+      "lng": -3.059416
+    },
+    {
+      "name": "Brynna",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5389249,
+      "lng": -3.4631462
+    },
+    {
+      "name": "Morriston",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6667495,
+      "lng": -3.9243273
+    },
+    {
+      "name": "Dolgellau",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.7426873,
+      "lng": -3.8855673
+    },
+    {
+      "name": "Llanfairfechan",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2531977,
+      "lng": -3.9750615
+    },
+    {
+      "name": "Taff's Well",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5385771,
+      "lng": -3.2606612
+    },
+    {
+      "name": "Rhosllanerchrugog",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.0127346,
+      "lng": -3.059416
+    },
+    {
+      "name": "Llandyb\u00efe",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.8201909,
+      "lng": -4.0065715
+    },
+    {
+      "name": "Dinas Powys",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4334895,
+      "lng": -3.213502
+    },
+    {
+      "name": "Church Stoke",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.540608,
+      "lng": -3.07303
+    },
+    {
+      "name": "Rhayader",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.2995285,
+      "lng": -3.5099938
+    },
+    {
+      "name": "Sealand",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2144555,
+      "lng": -2.9956689
+    },
+    {
+      "name": "West Cross",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5872191,
+      "lng": -4.0102932
     },
     {
       "name": "Holyhead",
@@ -3208,53 +2956,74 @@
       "lng": -4.6330966
     },
     {
-      "name": "Sketty",
+      "name": "Mountain Ash",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.6182045,
-      "lng": -3.986351
+      "lat": 51.6821033,
+      "lng": -3.3764418
     },
     {
-      "name": "Llanrumney",
+      "name": "Towyn",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.5195945,
-      "lng": -3.1213256
+      "lat": 52.5861123,
+      "lng": -4.0855906
     },
     {
-      "name": "Guilsfield",
+      "name": "Talbot Green",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.695412,
-      "lng": -3.1532907
+      "lat": 51.5364126,
+      "lng": -3.3867954
     },
     {
-      "name": "Rumney",
+      "name": "Abersychan",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.5077197,
-      "lng": -3.1280845
+      "lat": 51.7284015,
+      "lng": -3.0595405
     },
     {
-      "name": "Bettws",
+      "name": "Ferryside",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.6108349,
-      "lng": -3.0281527
+      "lat": 51.7671929,
+      "lng": -4.3685183
     },
     {
-      "name": "Hay-on-Wye",
+      "name": "Llanidloes",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.07446,
-      "lng": -3.124313
+      "lat": 52.4482359,
+      "lng": -3.5410891
     },
     {
-      "name": "Swansea",
+      "name": "North Cornelly",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.622,
-      "lng": -3.943
+      "lat": 51.5214781,
+      "lng": -3.7026884
+    },
+    {
+      "name": "Clydach",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6964314,
+      "lng": -3.8916304
+    },
+    {
+      "name": "Nelson",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6512503,
+      "lng": -3.2827132
+    },
+    {
+      "name": "Aberdulais",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6791431,
+      "lng": -3.7794145
     },
     {
       "name": "Buckley",
@@ -3264,11 +3033,172 @@
       "lng": -3.079987
     },
     {
-      "name": "Risca",
+      "name": "Colwyn Bay",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 51.611954,
-      "lng": -3.096482
+      "lat": 53.2953269,
+      "lng": -3.7262534
+    },
+    {
+      "name": "Connah's Quay",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2199037,
+      "lng": -3.0661782
+    },
+    {
+      "name": "Rhos on Sea",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.3129676,
+      "lng": -3.7439749
+    },
+    {
+      "name": "Glyncorrwg",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6796234,
+      "lng": -3.6273026
+    },
+    {
+      "name": "Llanrumney",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5195945,
+      "lng": -3.1213256
+    },
+    {
+      "name": "Narberth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7979622,
+      "lng": -4.7427383
+    },
+    {
+      "name": "Pontprennau",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5364675,
+      "lng": -3.1407192
+    },
+    {
+      "name": "Pencoed",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5256116,
+      "lng": -3.506453
+    },
+    {
+      "name": "Pen-y-fai",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.525366,
+      "lng": -3.595837
+    },
+    {
+      "name": "Pontypool",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7016878,
+      "lng": -3.0405374
+    },
+    {
+      "name": "Blaenavon",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7728191,
+      "lng": -3.0843833
+    },
+    {
+      "name": "Brynmawr",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7982408,
+      "lng": -3.1740109
+    },
+    {
+      "name": "Pontardawe",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.721986,
+      "lng": -3.848878
+    },
+    {
+      "name": "Maesteg",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6091804,
+      "lng": -3.658015
+    },
+    {
+      "name": "Cowbridge",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4616852,
+      "lng": -3.4472705
+    },
+    {
+      "name": "Rassau",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7993404,
+      "lng": -3.2216353
+    },
+    {
+      "name": "Portskewett",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5904472,
+      "lng": -2.7262919
+    },
+    {
+      "name": "Port Talbot",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5952353,
+      "lng": -3.7824148
+    },
+    {
+      "name": "Resolven",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7110541,
+      "lng": -3.6955499
+    },
+    {
+      "name": "Llandudno",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.322475,
+      "lng": -3.8243251
+    },
+    {
+      "name": "Letterston",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.9278455,
+      "lng": -4.9916123
+    },
+    {
+      "name": "Fforest-fach",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6480336,
+      "lng": -3.9856602
+    },
+    {
+      "name": "Bangor",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.228,
+      "lng": -4.129
+    },
+    {
+      "name": "Milford Haven",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.7130946,
+      "lng": -5.0359395
     },
     {
       "name": "Bridgend",
@@ -3276,6 +3206,97 @@
       "score_90d": 0,
       "lat": 51.504,
       "lng": -3.577
+    },
+    {
+      "name": "Tregarth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1902945,
+      "lng": -4.0904847
+    },
+    {
+      "name": "Llantwit Major",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4083212,
+      "lng": -3.4857779
+    },
+    {
+      "name": "Merthyr Tydfil",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.748,
+      "lng": -3.378
+    },
+    {
+      "name": "Penarth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4357312,
+      "lng": -3.175096
+    },
+    {
+      "name": "Rumney",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.5077197,
+      "lng": -3.1280845
+    },
+    {
+      "name": "Cwmbran",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.6536438,
+      "lng": -3.0208217
+    },
+    {
+      "name": "Wenvoe",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4491468,
+      "lng": -3.2655793
+    },
+    {
+      "name": "Sully",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.4071656,
+      "lng": -3.2143843
+    },
+    {
+      "name": "Fishguard",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 51.9938353,
+      "lng": -4.97681
+    },
+    {
+      "name": "Valley",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.284518,
+      "lng": -4.561922
+    },
+    {
+      "name": "Niwbwrch",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.165651,
+      "lng": -4.3582469
+    },
+    {
+      "name": "Pentraeth",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2816608,
+      "lng": -4.2145365
+    },
+    {
+      "name": "Waunfawr",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1096687,
+      "lng": -4.2005357
     },
     {
       "name": "Barmouth",
@@ -3299,18 +3320,39 @@
       "lng": -3.2717467
     },
     {
-      "name": "Towyn",
+      "name": "Dyserth",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 52.5861123,
-      "lng": -4.0855906
+      "lat": 53.3004802,
+      "lng": -3.4130545
     },
     {
-      "name": "Llandudno Junction",
+      "name": "Rhuddlan",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 53.2871333,
-      "lng": -3.8105036
+      "lat": 53.2914745,
+      "lng": -3.4655568
+    },
+    {
+      "name": "Rhyl",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.3207425,
+      "lng": -3.4907258
+    },
+    {
+      "name": "Denbigh",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.1853776,
+      "lng": -3.4178289
+    },
+    {
+      "name": "Old Colwyn",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 53.2885433,
+      "lng": -3.7015251
     },
     {
       "name": "Penmaenmawr",
@@ -3320,11 +3362,18 @@
       "lng": -3.9200268
     },
     {
-      "name": "Abergele",
+      "name": "Llanrwst",
       "nation": "Wales",
       "score_90d": 0,
-      "lat": 53.2840692,
-      "lng": -3.5810655
+      "lat": 53.1415318,
+      "lng": -3.7939311
+    },
+    {
+      "name": "Blaenau Ffestiniog",
+      "nation": "Wales",
+      "score_90d": 0,
+      "lat": 52.9945942,
+      "lng": -3.9379224
     },
     {
       "name": "Penrhyndeudraeth",
@@ -3341,18 +3390,277 @@
       "lng": -4.1277481
     },
     {
-      "name": "Gaerwen",
-      "nation": "Wales",
-      "score_90d": 0,
-      "lat": 53.2234878,
-      "lng": -4.2733853
-    },
-    {
       "name": "Amlwch",
       "nation": "Wales",
       "score_90d": 0,
       "lat": 53.4090317,
       "lng": -4.342649
+    },
+    {
+      "name": "Warrenpoint",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.0999923,
+      "lng": -6.2512827
+    },
+    {
+      "name": "Carryduff",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.5184788,
+      "lng": -5.8874586
+    },
+    {
+      "name": "Saintfield",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.4603955,
+      "lng": -5.8325813
+    },
+    {
+      "name": "Dromore",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.5128552,
+      "lng": -7.4576175
+    },
+    {
+      "name": "Tandragee",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.3525124,
+      "lng": -6.4123562
+    },
+    {
+      "name": "Dunmurry",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.5532988,
+      "lng": -6.0030208
+    },
+    {
+      "name": "Enniskillen",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.344,
+      "lng": -7.639
+    },
+    {
+      "name": "Magherafelt",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.7544757,
+      "lng": -6.6078073
+    },
+    {
+      "name": "Moy",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.4467386,
+      "lng": -6.6911155
+    },
+    {
+      "name": "Larne",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.8508458,
+      "lng": -5.8183116
+    },
+    {
+      "name": "Ballynahinch",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.4026038,
+      "lng": -5.8960151
+    },
+    {
+      "name": "Moira",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.4792925,
+      "lng": -6.2301652
+    },
+    {
+      "name": "Lurgan",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.460824,
+      "lng": -6.3292491
+    },
+    {
+      "name": "Garvagh",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.982536,
+      "lng": -6.6877148
+    },
+    {
+      "name": "Craigavon",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.447,
+      "lng": -6.389
+    },
+    {
+      "name": "Newbuildings",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.959093,
+      "lng": -7.3587103
+    },
+    {
+      "name": "Crumlin",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.6206167,
+      "lng": -6.2149351
+    },
+    {
+      "name": "Coleraine",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 55.1315912,
+      "lng": -6.671861
+    },
+    {
+      "name": "Antrim",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.715139,
+      "lng": -6.2192038
+    },
+    {
+      "name": "Belfast",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.597,
+      "lng": -5.93
+    },
+    {
+      "name": "Lisburn",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.51,
+      "lng": -6.038
+    },
+    {
+      "name": "Rathfriland",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.2381785,
+      "lng": -6.1603136
+    },
+    {
+      "name": "Comber",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.5498342,
+      "lng": -5.7454313
+    },
+    {
+      "name": "Londonderry",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.9978678,
+      "lng": -7.3213056
+    },
+    {
+      "name": "Hillsborough",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.462813,
+      "lng": -6.0830844
+    },
+    {
+      "name": "Limavady",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 55.0504857,
+      "lng": -6.9505134
+    },
+    {
+      "name": "Ballymena",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.864,
+      "lng": -6.276
+    },
+    {
+      "name": "Portstewart",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 55.1829096,
+      "lng": -6.7187008
+    },
+    {
+      "name": "Glengormley",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.6718077,
+      "lng": -5.9594082
+    },
+    {
+      "name": "Ballycastle",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 55.2006882,
+      "lng": -6.250282
+    },
+    {
+      "name": "Carrickfergus",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.7136165,
+      "lng": -5.8073112
+    },
+    {
+      "name": "Cookstown",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.643673,
+      "lng": -6.741601
+    },
+    {
+      "name": "Dundonald",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.5947412,
+      "lng": -5.8105342
+    },
+    {
+      "name": "Dunloy",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 55.0111673,
+      "lng": -6.4111633
+    },
+    {
+      "name": "Whitehead",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.7525197,
+      "lng": -5.7095385
+    },
+    {
+      "name": "Aghalee",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.5205213,
+      "lng": -6.2679269
+    },
+    {
+      "name": "Castlederg",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.7087956,
+      "lng": -7.593125
+    },
+    {
+      "name": "Newry",
+      "nation": "Northern Ireland",
+      "score_90d": 0,
+      "lat": 54.176,
+      "lng": -6.337
     },
     {
       "name": "Newcastle",
@@ -3369,270 +3677,11 @@
       "lng": -7.3
     },
     {
-      "name": "Enniskillen",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.344,
-      "lng": -7.639
-    },
-    {
-      "name": "Warrenpoint",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.0999923,
-      "lng": -6.2512827
-    },
-    {
-      "name": "Limavady",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 55.0504857,
-      "lng": -6.9505134
-    },
-    {
-      "name": "Carryduff",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.5184788,
-      "lng": -5.8874586
-    },
-    {
-      "name": "Larne",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.8508458,
-      "lng": -5.8183116
-    },
-    {
-      "name": "Glengormley",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.6718077,
-      "lng": -5.9594082
-    },
-    {
-      "name": "Dunmurry",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.5532988,
-      "lng": -6.0030208
-    },
-    {
-      "name": "Holywood",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.6404494,
-      "lng": -5.8361723
-    },
-    {
-      "name": "Lurgan",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.460824,
-      "lng": -6.3292491
-    },
-    {
-      "name": "Whitehead",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.7525197,
-      "lng": -5.7095385
-    },
-    {
-      "name": "Moira",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.4792925,
-      "lng": -6.2301652
-    },
-    {
-      "name": "Crumlin",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.6206167,
-      "lng": -6.2149351
-    },
-    {
-      "name": "Newbuildings",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.959093,
-      "lng": -7.3587103
-    },
-    {
-      "name": "Belfast",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.597,
-      "lng": -5.93
-    },
-    {
-      "name": "Dromore",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.5128552,
-      "lng": -7.4576175
-    },
-    {
-      "name": "Garvagh",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.982536,
-      "lng": -6.6877148
-    },
-    {
-      "name": "Hillsborough",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.462813,
-      "lng": -6.0830844
-    },
-    {
-      "name": "Cookstown",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.643673,
-      "lng": -6.741601
-    },
-    {
       "name": "Maghera",
       "nation": "Northern Ireland",
       "score_90d": 0,
       "lat": 54.8448023,
       "lng": -6.6718648
-    },
-    {
-      "name": "Ballynahinch",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.4026038,
-      "lng": -5.8960151
-    },
-    {
-      "name": "Saintfield",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.4603955,
-      "lng": -5.8325813
-    },
-    {
-      "name": "Ballycastle",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 55.2006882,
-      "lng": -6.250282
-    },
-    {
-      "name": "Dunloy",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 55.0111673,
-      "lng": -6.4111633
-    },
-    {
-      "name": "Portglenone",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.8733857,
-      "lng": -6.4751493
-    },
-    {
-      "name": "Ballymena",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.864,
-      "lng": -6.276
-    },
-    {
-      "name": "Moy",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.4467386,
-      "lng": -6.6911155
-    },
-    {
-      "name": "Aghalee",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.5205213,
-      "lng": -6.2679269
-    },
-    {
-      "name": "Tandragee",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.3525124,
-      "lng": -6.4123562
-    },
-    {
-      "name": "Newry",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.176,
-      "lng": -6.337
-    },
-    {
-      "name": "Carrickfergus",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.7136165,
-      "lng": -5.8073112
-    },
-    {
-      "name": "Lisburn",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.51,
-      "lng": -6.038
-    },
-    {
-      "name": "Antrim",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.715139,
-      "lng": -6.2192038
-    },
-    {
-      "name": "Craigavon",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.447,
-      "lng": -6.389
-    },
-    {
-      "name": "Comber",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.5498342,
-      "lng": -5.7454313
-    },
-    {
-      "name": "Magherafelt",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.7544757,
-      "lng": -6.6078073
-    },
-    {
-      "name": "Banbridge",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.3514168,
-      "lng": -6.2714623
-    },
-    {
-      "name": "Rathfriland",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.2381785,
-      "lng": -6.1603136
-    },
-    {
-      "name": "Londonderry",
-      "nation": "Northern Ireland",
-      "score_90d": 0,
-      "lat": 54.9978678,
-      "lng": -7.3213056
     },
     {
       "name": "Donaghadee",
@@ -3642,18 +3691,18 @@
       "lng": -5.5375794
     },
     {
-      "name": "Castlederg",
+      "name": "Portglenone",
       "nation": "Northern Ireland",
       "score_90d": 0,
-      "lat": 54.7087956,
-      "lng": -7.593125
+      "lat": 54.8733857,
+      "lng": -6.4751493
     },
     {
-      "name": "Coleraine",
+      "name": "Banbridge",
       "nation": "Northern Ireland",
       "score_90d": 0,
-      "lat": 55.1315912,
-      "lng": -6.671861
+      "lat": 54.3514168,
+      "lng": -6.2714623
     },
     {
       "name": "Kilkeel",
@@ -3663,11 +3712,11 @@
       "lng": -6.0059949
     },
     {
-      "name": "Portstewart",
+      "name": "Holywood",
       "nation": "Northern Ireland",
       "score_90d": 0,
-      "lat": 55.1829096,
-      "lng": -6.7187008
+      "lat": 54.6404494,
+      "lng": -5.8361723
     }
   ]
 }
